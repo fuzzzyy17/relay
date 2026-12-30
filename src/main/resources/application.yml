@@ -1,0 +1,11 @@
+server:
+  address: 127.0.0.1
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/relay
+    username: relay
+    password: relay_local
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
